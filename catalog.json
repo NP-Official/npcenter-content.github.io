@@ -1,0 +1,14 @@
+{
+  "version": "20251031_2000",
+  "items": [
+    {
+      "id": "main_photo_001",
+      "type": "image",
+      "title": "Это Жирак",
+      "description": "Оригинал, октябрь 2025",
+      "media_url": "zhirak.jpg",
+      "timestamp": "2025-10-31T20:00:00Z",
+      "is_featured": true
+    }
+  ]
+}
